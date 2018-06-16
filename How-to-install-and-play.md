@@ -1,7 +1,7 @@
 # Installation
 1. Install tModLoader : https://github.com/blushiemagic/tModLoader
-2. Download SplitScreen from the Releases page(TODO) or the Mod Browser(TODO)
-    - If you download the SplitScreen.tmod: Go to Terraria main menu -> Mods -> Open Mods Folder and place the .tmod file there
+2. Download SplitScreen from the Releases page or the Mod Browser
+    - If you download the SplitScreen.tmod from the Releases page: Go to Terraria main menu -> Mods -> Open Mods Folder and place the .tmod file there
 3. (Optional) Install x360ce: https://github.com/Ilyaki/TerrariaSplitScreen/wiki/(Optional)-Setting-up-x360ce
 
 # How to play
