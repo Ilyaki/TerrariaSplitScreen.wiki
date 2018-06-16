@@ -1,7 +1,8 @@
 # Installation
 1. Install tModLoader : https://github.com/blushiemagic/tModLoader
-2. Download SplitScreen.tmod from the Releases page(TODO) or the Mod Browser(TODO)
-3. (Optional) Install x360ce (TODO)
+2. Download SplitScreen from the Releases page(TODO) or the Mod Browser(TODO)
+    - If you download the SplitScreen.tmod: Go to Terraria main menu -> Mods -> Open Mods Folder and place the .tmod file there
+3. (Optional) Install x360ce: https://github.com/Ilyaki/TerrariaSplitScreen/wiki/(Optional)-Setting-up-x360ce
 
 # How to play
 1. Go to your Terraria installation folder, e.g. C:\Program Files (x86)\Steam\steamapps\common\Terraria and launch `Terraria.exe` as many times as you need
@@ -14,3 +15,7 @@
 # Tips
 - Use a different character for each window, or you may break your save
 - If you experience any bugs with controllers, it is recommended to install x360ce
+- Running multiple instances of Terraria can be very taxing on your computer. If you have poor performance, follow these steps
+    - Toggle Frame Skip in video settings. See what works best for you.
+    - Turn Quality in video settings down.
+    - Set Lighting in video settings to Retro
