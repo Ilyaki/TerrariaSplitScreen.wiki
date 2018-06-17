@@ -17,5 +17,5 @@
 - If you experience any bugs with controllers, it is recommended to install x360ce
 - Running multiple instances of Terraria can be very taxing on your computer. If you have poor performance, follow these steps
     - Toggle Frame Skip in video settings. See what works best for you.
-    - Turn Quality in video settings down.
-    - Set Lighting in video settings to Retro
+    - Turn down Quality in video settings down.
+    - Set Lighting in video settings to Retro.
