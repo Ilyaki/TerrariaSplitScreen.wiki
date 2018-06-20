@@ -19,3 +19,4 @@
     - Toggle Frame Skip in video settings. See what works best for you.
     - Turn down Quality in video settings down.
     - Set Lighting in video settings to Retro.
+- If you crash on launch, make sure to install the latest .NET Framework: https://www.microsoft.com/en-us/download/details.aspx?id=55170
