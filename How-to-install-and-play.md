@@ -28,4 +28,5 @@
     - Set Lighting in video settings to Retro.
     - **Set multithreading lighting as high as possible (Very important)**
 - If you crash on launch, make sure to install the latest .NET Framework: https://www.microsoft.com/en-us/download/details.aspx?id=55170
+- Terraria may crash if you try to mod reload from within the game. I highly recommend restarting Terraria fully after enabling/disabling mods.
 - *If you don't have enough screen space to resize the windows, try setting up a virtual super resolution: https://github.com/Ilyaki/TerrariaSplitScreen/wiki/(Optional)-Setting-up-a-virtual-super-resolution
